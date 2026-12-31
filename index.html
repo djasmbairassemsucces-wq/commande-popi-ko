@@ -3,16 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#1a0f0a">
   <meta name="robots" content="noindex">
-  <title>Commander à table | Popiko Chicken</title>
-  <meta name="description" content="Commandez depuis votre table : choisissez vos plats et envoyez votre commande en cuisine.">
-  <link rel="icon" type="image/jpeg" href="images/logo.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <title>Espace gérant | Popiko Chicken</title>
+  <link rel="icon" type="image/jpeg" href="../images/logo.jpg">
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/client.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/staff.css">
+  <link rel="stylesheet" href="../css/manager.css">
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -25,54 +22,40 @@
     <linearGradient id="gCola" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a2214"/><stop offset="1" stop-color="#150805"/></linearGradient>
   </defs></svg>
 
-  <header class="top">
-    <img class="logo" src="images/logo.jpg" alt="Popiko Chicken" width="120" height="34">
-    <h1 class="sr-only" id="restaurantName">Popiko Chicken</h1>
-    <button id="tableButton" class="table-button" type="button"></button>
+  <div id="gate" class="gate" hidden>
+    <form id="gateForm" autocomplete="off">
+      <img src="../images/logo.jpg" alt="Popiko Chicken">
+      <h1>Espace gérant</h1>
+      <label class="sr-only" for="gatePin">Code d'accès</label>
+      <input id="gatePin" type="password" inputmode="numeric" maxlength="8" placeholder="••••">
+      <button type="submit">Entrer</button>
+      <p class="error" id="gateError" role="alert"></p>
+    </form>
+  </div>
+
+  <header class="bar">
+    <h1>Popiko Chicken</h1>
+    <span class="pill" id="liveStatus">En direct</span>
+    <span class="spacer"></span>
+    <a class="btn ghost" href="../cuisine/index.html" target="_blank" rel="noopener" style="text-decoration:none">Écran cuisine</a>
+    <a class="btn ghost" href="../index.html?table=1" target="_blank" rel="noopener" style="text-decoration:none">Écran client</a>
   </header>
-  <nav id="tabs" class="tabs" aria-label="Catégories de la carte"></nav>
-  <main id="menu"></main>
+  <nav class="nav-m" id="nav">
+    <button type="button" class="on" data-tab="dashboard">Tableau de bord</button>
+    <button type="button" data-tab="orders">Commandes</button>
+    <button type="button" data-tab="menu">Carte et photos</button>
+    <button type="button" data-tab="tables">Tables et QR codes</button>
+  </nav>
 
-  <button id="cartBar" class="cart-bar" type="button" hidden></button>
+  <main class="layout" id="view"></main>
+  <div id="modal" class="modal" hidden></div>
 
-  <div id="sheet" class="sheet" hidden>
-    <div class="sheet-backdrop" id="sheetBackdrop"></div>
-    <section class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
-      <div class="sheet-head"><h2 id="sheetTitle">Ma commande</h2><button id="sheetClose" class="link" type="button">Fermer</button></div>
-      <div id="cartLines"></div>
-      <form id="orderForm" novalidate>
-        <label for="customerName">Prénom (facultatif)</label>
-        <input id="customerName" type="text" autocomplete="given-name" maxlength="30">
-        <label for="orderNote">Précisions (facultatif)</label>
-        <textarea id="orderNote" maxlength="200" placeholder="Sans piment, sans oignon…"></textarea>
-        <button class="submit" type="submit">Envoyer en cuisine</button>
-        <p id="formNote" class="hint" role="alert"></p>
-      </form>
-    </section>
-  </div>
-
-  <div id="tablePicker" class="overlay" hidden>
-    <div class="overlay-box">
-      <h2>À quelle table êtes-vous&nbsp;?</h2>
-      <div id="tableGrid" class="table-grid"></div>
-    </div>
-  </div>
-
-  <div id="tracking" class="overlay" hidden>
-    <div class="overlay-box">
-      <p class="small" id="trackingTable"></p>
-      <h2 id="trackingTitle"></h2>
-      <ol class="steps" id="trackingSteps"></ol>
-      <p id="trackingText" class="status-text"></p>
-      <button id="newOrder" class="submit" type="button">Commander autre chose</button>
-    </div>
-  </div>
-
-  <script src="js/config.js"></script>
-  <script src="js/default-menu.js"></script>
-  <script src="js/illustrations.js"></script>
-  <script src="js/store.js"></script>
-  <script src="js/photos.js"></script>
-  <script src="js/client.js"></script>
+  <script src="../js/config.js"></script>
+  <script src="../js/default-menu.js"></script>
+  <script src="../js/illustrations.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/photos.js"></script>
+  <script src="../js/gate.js"></script>
+  <script src="../js/manager.js"></script>
 </body>
 </html>

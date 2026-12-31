@@ -4,28 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Espace gérant | Popiko Chicken</title>
+  <title>Cuisine | Popiko Chicken</title>
   <link rel="icon" type="image/jpeg" href="../images/logo.jpg">
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../css/staff.css">
-  <link rel="stylesheet" href="../css/manager.css">
 </head>
 <body>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-    <linearGradient id="gFry" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7b955"/><stop offset="1" stop-color="#d8701a"/></linearGradient>
-    <linearGradient id="gDark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8662a"/><stop offset="1" stop-color="#6e2a0c"/></linearGradient>
-    <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8532f"/><stop offset="1" stop-color="#8c1b0d"/></linearGradient>
-    <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd978"/><stop offset="1" stop-color="#ee9c25"/></linearGradient>
-    <linearGradient id="gBun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6b862"/><stop offset="1" stop-color="#d4822a"/></linearGradient>
-    <linearGradient id="gTort" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8e4b9"/><stop offset="1" stop-color="#e2bd80"/></linearGradient>
-    <linearGradient id="gCola" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a2214"/><stop offset="1" stop-color="#150805"/></linearGradient>
-  </defs></svg>
-
   <div id="gate" class="gate" hidden>
     <form id="gateForm" autocomplete="off">
       <img src="../images/logo.jpg" alt="Popiko Chicken">
-      <h1>Espace gérant</h1>
+      <h1>Écran cuisine</h1>
       <label class="sr-only" for="gatePin">Code d'accès</label>
       <input id="gatePin" type="password" inputmode="numeric" maxlength="8" placeholder="••••">
       <button type="submit">Entrer</button>
@@ -34,28 +23,23 @@
   </div>
 
   <header class="bar">
-    <h1>Popiko Chicken</h1>
-    <span class="pill" id="liveStatus">En direct</span>
+    <h1>Cuisine</h1>
+    <span class="pill" id="countNew"></span>
+    <span class="pill" id="countPrep"></span>
     <span class="spacer"></span>
-    <a class="btn ghost" href="../cuisine/index.html" target="_blank" rel="noopener" style="text-decoration:none">Écran cuisine</a>
-    <a class="btn ghost" href="../index.html?table=1" target="_blank" rel="noopener" style="text-decoration:none">Écran client</a>
+    <button id="soundToggle" class="btn ghost" type="button">Activer le son</button>
+    <a class="btn ghost" href="../index.html?table=1" target="_blank" rel="noopener" style="text-decoration:none">Ouvrir l’écran client</a>
   </header>
-  <nav class="nav-m" id="nav">
-    <button type="button" class="on" data-tab="dashboard">Tableau de bord</button>
-    <button type="button" data-tab="orders">Commandes</button>
-    <button type="button" data-tab="menu">Carte et photos</button>
-    <button type="button" data-tab="tables">Tables et QR codes</button>
-  </nav>
-
-  <main class="layout" id="view"></main>
-  <div id="modal" class="modal" hidden></div>
+  <div class="tabs-k">
+    <button type="button" class="on" data-view="active">En cours</button>
+    <button type="button" data-view="done">Terminées</button>
+  </div>
+  <main id="board" class="board"></main>
 
   <script src="../js/config.js"></script>
   <script src="../js/default-menu.js"></script>
-  <script src="../js/illustrations.js"></script>
   <script src="../js/store.js"></script>
-  <script src="../js/photos.js"></script>
   <script src="../js/gate.js"></script>
-  <script src="../js/manager.js"></script>
+  <script src="../js/kitchen.js"></script>
 </body>
 </html>
