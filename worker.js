@@ -371,7 +371,7 @@ const NEXT = { new: ['preparing', 'cancelled'], preparing: ['ready', 'cancelled'
 let ready;
 
 async function api(req, env, url) {
-  const db = env.DB, path = url.pathname.slice(5), method = req.method;
+  const db = env.BASE || env.DB, path = url.pathname.slice(5), method = req.method;
   if (!db) return json({ error: 'no-db' }, 500);
   ready ||= await db.batch([
     db.prepare('CREATE TABLE IF NOT EXISTS pc_kv (k TEXT PRIMARY KEY, v TEXT NOT NULL)'),

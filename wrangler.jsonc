@@ -4,6 +4,6 @@
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
   "d1_databases": [
-    { "binding": "DB", "database_name": "popiko", "database_id": "2d2c4fe4-3523-4b85-9df4-6b584cdb1c25" }
+    { "binding": "BASE", "database_name": "popi-ko-base", "database_id": "2d2c4fe4-3523-4b85-9df4-6b584cdb1c25" }
   ]
 }
