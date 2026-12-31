@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Cuisine | Popiko Chicken</title>
+  <link rel="icon" type="image/jpeg" href="../images/logo.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/staff.css">
+</head>
+<body>
+  <div id="gate" class="gate" hidden>
+    <form id="gateForm" autocomplete="off">
+      <img src="../images/logo.jpg" alt="Popiko Chicken">
+      <h1>Écran cuisine</h1>
+      <label class="sr-only" for="gatePin">Code d'accès</label>
+      <input id="gatePin" type="password" inputmode="numeric" maxlength="8" placeholder="••••">
+      <button type="submit">Entrer</button>
+      <p class="error" id="gateError" role="alert"></p>
+    </form>
+  </div>
+
+  <header class="bar">
+    <h1>Cuisine</h1>
+    <span class="pill" id="countNew"></span>
+    <span class="pill" id="countPrep"></span>
+    <span class="spacer"></span>
+    <button id="soundToggle" class="btn ghost" type="button">Activer le son</button>
+    <a class="btn ghost" href="../index.html?table=1" target="_blank" rel="noopener" style="text-decoration:none">Ouvrir l’écran client</a>
+  </header>
+  <div class="tabs-k">
+    <button type="button" class="on" data-view="active">En cours</button>
+    <button type="button" data-view="done">Terminées</button>
+  </div>
+  <main id="board" class="board"></main>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/default-menu.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/gate.js"></script>
+  <script src="../js/kitchen.js"></script>
+</body>
+</html>

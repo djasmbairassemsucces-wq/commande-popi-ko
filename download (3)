@@ -1,0 +1,4 @@
+images/originals/*
+!images/originals/.gitkeep
+.DS_Store
+node_modules/

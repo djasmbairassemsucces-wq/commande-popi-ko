@@ -1,0 +1,44 @@
+Déposez vos photos dans ce dossier avec exactement ces noms (minuscules).
+Formats acceptés : .jpg .jpeg .png .webp. Photos horizontales de préférence, moins de 300 Ko.
+
+Nom du fichier                                   Plat
+demi-poulet-frit.jpg                             Demi-poulet frit
+poulet-entier-frit.jpg                           Poulet entier frit
+demi-poulet-roti-a-l-orleanaise.jpg              Demi-poulet rôti à l’Orléanaise
+poulet-entier-roti-a-l-orleanaise.jpg            Poulet entier rôti à l’Orléanaise
+poulet-frit-coreen.jpg                           Poulet frit coréen
+poulet-frit-au-fromage-dore.jpg                  Poulet frit au fromage doré
+cuisse-de-poulet-frit.jpg                        Cuisse de poulet frit
+cuisse-de-poulet-au-miel.jpg                     Cuisse de poulet au miel
+ailes-de-poulet-frit.jpg                         Ailes de poulet frit
+ailes-de-poulet-grillees-a-l-orleanaise.jpg      Ailes de poulet grillées à l’Orléanaise
+boules-de-fromage-croustillantes.jpg             Boules de fromage croustillantes
+batonnet-de-filet-de-poulet-xxl.jpg              Bâtonnet de filet de poulet XXL
+nuggets-popi.jpg                                 Nuggets POPI
+popcorn-de-poulet.jpg                            Popcorn de poulet
+riz-saute.jpg                                    Riz sauté
+frites.jpg                                       Frites
+cola.jpg                                         Cola
+burger-signature-au-poulet-frit.jpg              Burger signature au poulet frit
+burger-au-poulet-grille.jpg                      Burger au poulet grillé
+double-mega-burger-au-poulet-frit.jpg            Double Mega Burger au poulet frit
+burger-au-boeuf.jpg                              Burger au bœuf
+cheeseburger-au-boeuf.jpg                        Cheeseburger au bœuf
+double-cheeseburger-au-boeuf.jpg                 Double Cheeseburger au bœuf
+shawarma-au-poulet.jpg                           Shawarma au poulet
+shawarma-mexicain-au-poulet.jpg                  Shawarma mexicain au poulet
+shawarma-au-boeuf-juteux.jpg                     Shawarma au bœuf juteux
+pizza-classique-a-la-viande.jpg                  Pizza classique à la viande
+pizza-au-poulet.jpg                              Pizza au poulet
+pizza-au-poulet-frit.jpg                         Pizza au poulet frit
+pizza-aux-fruits-de-mer.jpg                      Pizza aux fruits de mer
+pizza-supreme-poulet-et-fruits-de-mer.jpg        Pizza Suprême poulet et fruits de mer
+menu-a.jpg                                       Menu A
+menu-b.jpg                                       Menu B
+menu-c.jpg                                       Menu C
+menu-d.jpg                                       Menu D
+menu-e.jpg                                       Menu E
+menu-2a.jpg                                      Menu 2A
+menu-2b.jpg                                      Menu 2B
+menu-2c.jpg                                      Menu 2C
+menu-anniversaire.jpg                            Menu anniversaire
